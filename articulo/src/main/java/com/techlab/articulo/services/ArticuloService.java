@@ -110,4 +110,10 @@ public class ArticuloService {
         Articulo articulo = buscarPorId(id);
         articulo.setActivo(false);
     }
+
+    @Transactional
+    public void reactivar(Long id){
+        Articulo articulo = buscarPorId(id);
+        articulo.setActivo(true);
+    }
 }
